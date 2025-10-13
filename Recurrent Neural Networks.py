@@ -51,32 +51,32 @@ processed_input = preprocess_input(user_input)
 prediction = model.predict(processed_input)
 sentiment = "Positive" if prediction[0][0] > 0.5 else "Negative"
 
-OUTPUT
-Epoch 1/10
-391/391 ━━━━━━━━━━━━━━━━━━━━ 239s 591ms/step - accuracy: 0.7474 - loss: 0.4923 - val_accuracy: 0.8572 - val_loss: 0.3506
-Epoch 2/10
-391/391 ━━━━━━━━━━━━━━━━━━━━ 226s 577ms/step - accuracy: 0.8968 - loss: 0.2632 - val_accuracy: 0.8699 - val_loss: 0.3124
-Epoch 3/10
-391/391 ━━━━━━━━━━━━━━━━━━━━ 223s 570ms/step - accuracy: 0.9287 - loss: 0.1878 - val_accuracy: 0.8566 - val_loss: 0.3838
-Epoch 4/10
-391/391 ━━━━━━━━━━━━━━━━━━━━ 219s 559ms/step - accuracy: 0.9433 - loss: 0.1536 - val_accuracy: 0.8627 - val_loss: 0.3856
-Epoch 5/10
-391/391 ━━━━━━━━━━━━━━━━━━━━ 221s 565ms/step - accuracy: 0.9664 - loss: 0.1009 - val_accuracy: 0.8156 - val_loss: 0.4365
-Epoch 6/10
-391/391 ━━━━━━━━━━━━━━━━━━━━ 220s 562ms/step - accuracy: 0.9508 - loss: 0.1376 - val_accuracy: 0.8508 - val_loss: 0.4987
-Epoch 7/10
-391/391 ━━━━━━━━━━━━━━━━━━━━ 215s 550ms/step - accuracy: 0.9728 - loss: 0.0786 - val_accuracy: 0.8570 - val_loss: 0.4867
-Epoch 8/10
-391/391 ━━━━━━━━━━━━━━━━━━━━ 216s 552ms/step - accuracy: 0.9833 - loss: 0.0501 - val_accuracy: 0.8536 - val_loss: 0.5613
-Epoch 9/10
-391/391 ━━━━━━━━━━━━━━━━━━━━ 213s 545ms/step - accuracy: 0.9898 - loss: 0.0369 - val_accuracy: 0.8298 - val_loss: 0.5608
-Epoch 10/10
-391/391 ━━━━━━━━━━━━━━━━━━━━ 219s 559ms/step - accuracy: 0.9646 - loss: 0.1031 - val_accuracy: 0.8558 - val_loss: 0.6110
+# OUTPUT
+# Epoch 1/10
+# 391/391 ━━━━━━━━━━━━━━━━━━━━ 239s 591ms/step - accuracy: 0.7474 - loss: 0.4923 - val_accuracy: 0.8572 - val_loss: 0.3506
+# Epoch 2/10
+# 391/391 ━━━━━━━━━━━━━━━━━━━━ 226s 577ms/step - accuracy: 0.8968 - loss: 0.2632 - val_accuracy: 0.8699 - val_loss: 0.3124
+# Epoch 3/10
+# 391/391 ━━━━━━━━━━━━━━━━━━━━ 223s 570ms/step - accuracy: 0.9287 - loss: 0.1878 - val_accuracy: 0.8566 - val_loss: 0.3838
+# Epoch 4/10
+# 391/391 ━━━━━━━━━━━━━━━━━━━━ 219s 559ms/step - accuracy: 0.9433 - loss: 0.1536 - val_accuracy: 0.8627 - val_loss: 0.3856
+# Epoch 5/10
+# 391/391 ━━━━━━━━━━━━━━━━━━━━ 221s 565ms/step - accuracy: 0.9664 - loss: 0.1009 - val_accuracy: 0.8156 - val_loss: 0.4365
+# Epoch 6/10
+# 391/391 ━━━━━━━━━━━━━━━━━━━━ 220s 562ms/step - accuracy: 0.9508 - loss: 0.1376 - val_accuracy: 0.8508 - val_loss: 0.4987
+# Epoch 7/10
+# 391/391 ━━━━━━━━━━━━━━━━━━━━ 215s 550ms/step - accuracy: 0.9728 - loss: 0.0786 - val_accuracy: 0.8570 - val_loss: 0.4867
+# Epoch 8/10
+# 391/391 ━━━━━━━━━━━━━━━━━━━━ 216s 552ms/step - accuracy: 0.9833 - loss: 0.0501 - val_accuracy: 0.8536 - val_loss: 0.5613
+# Epoch 9/10
+# 391/391 ━━━━━━━━━━━━━━━━━━━━ 213s 545ms/step - accuracy: 0.9898 - loss: 0.0369 - val_accuracy: 0.8298 - val_loss: 0.5608
+# Epoch 10/10
+# 391/391 ━━━━━━━━━━━━━━━━━━━━ 219s 559ms/step - accuracy: 0.9646 - loss: 0.1031 - val_accuracy: 0.8558 - val_loss: 0.6110
 
-782/782 ━━━━━━━━━━━━━━━━━━━━ 68s 86ms/step 
-Precision: 0.84, Recall: 0.88, F1 Score: 0.86
-Enter a movie review:  The movie was fantastic and emotional!
-1/1 ━━━━━━━━━━━━━━━━━━━━ 0s 138ms/step
+# 782/782 ━━━━━━━━━━━━━━━━━━━━ 68s 86ms/step 
+# Precision: 0.84, Recall: 0.88, F1 Score: 0.86
+# Enter a movie review:  The movie was fantastic and emotional!
+# 1/1 ━━━━━━━━━━━━━━━━━━━━ 0s 138ms/step
 Predicted Sentiment: Positive (Probability: 0.54)
 
 
